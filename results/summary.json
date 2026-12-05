@@ -1,0 +1,249 @@
+{
+  "python_version": "3.13.9",
+  "numpy_version": "2.3.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD",
+  "cpu_count": 16,
+  "rows": [
+    {
+      "n": 10000,
+      "layout": "AoS_Python_List",
+      "memory_mb": 3.705,
+      "step_ms": 3.5752,
+      "ke_ms": 1.9307,
+      "height_scan_ms": 0.7492,
+      "random_read_ms": 2.9239,
+      "step_throughput_m_per_s": 2.797
+    },
+    {
+      "n": 10000,
+      "layout": "AoS_NumPy_Structured",
+      "memory_mb": 0.61,
+      "step_ms": 0.53,
+      "ke_ms": 0.1463,
+      "height_scan_ms": 0.0643,
+      "random_read_ms": 1.0964,
+      "step_throughput_m_per_s": 18.868
+    },
+    {
+      "n": 10000,
+      "layout": "SoA_NumPy_Naive",
+      "memory_mb": 0.544,
+      "step_ms": 0.4051,
+      "ke_ms": 0.0791,
+      "height_scan_ms": 0.0079,
+      "random_read_ms": 0.1284,
+      "step_throughput_m_per_s": 24.685
+    },
+    {
+      "n": 10000,
+      "layout": "SoA_NumPy_InPlace",
+      "memory_mb": 0.772,
+      "step_ms": 0.0511,
+      "ke_ms": 0.0342,
+      "height_scan_ms": 0.0076,
+      "random_read_ms": 0.1296,
+      "step_throughput_m_per_s": 195.695
+    },
+    {
+      "n": 50000,
+      "layout": "AoS_Python_List",
+      "memory_mb": 18.544,
+      "step_ms": 18.802,
+      "ke_ms": 10.1103,
+      "height_scan_ms": 5.5053,
+      "random_read_ms": 9.7399,
+      "step_throughput_m_per_s": 2.659
+    },
+    {
+      "n": 50000,
+      "layout": "AoS_NumPy_Structured",
+      "memory_mb": 3.052,
+      "step_ms": 3.1972,
+      "ke_ms": 1.3298,
+      "height_scan_ms": 0.2667,
+      "random_read_ms": 2.1813,
+      "step_throughput_m_per_s": 15.639
+    },
+    {
+      "n": 50000,
+      "layout": "SoA_NumPy_Naive",
+      "memory_mb": 2.718,
+      "step_ms": 2.4985,
+      "ke_ms": 0.6323,
+      "height_scan_ms": 0.0152,
+      "random_read_ms": 0.2192,
+      "step_throughput_m_per_s": 20.012
+    },
+    {
+      "n": 50000,
+      "layout": "SoA_NumPy_InPlace",
+      "memory_mb": 3.862,
+      "step_ms": 0.1878,
+      "ke_ms": 0.1585,
+      "height_scan_ms": 0.0196,
+      "random_read_ms": 0.2822,
+      "step_throughput_m_per_s": 266.241
+    },
+    {
+      "n": 100000,
+      "layout": "AoS_Python_List",
+      "memory_mb": 37.004,
+      "step_ms": 31.6808,
+      "ke_ms": 20.582,
+      "height_scan_ms": 11.2404,
+      "random_read_ms": 10.3435,
+      "step_throughput_m_per_s": 3.156
+    },
+    {
+      "n": 100000,
+      "layout": "AoS_NumPy_Structured",
+      "memory_mb": 6.104,
+      "step_ms": 6.9546,
+      "ke_ms": 3.1497,
+      "height_scan_ms": 0.5724,
+      "random_read_ms": 4.4069,
+      "step_throughput_m_per_s": 14.379
+    },
+    {
+      "n": 100000,
+      "layout": "SoA_NumPy_Naive",
+      "memory_mb": 5.436,
+      "step_ms": 7.2334,
+      "ke_ms": 2.0833,
+      "height_scan_ms": 0.0237,
+      "random_read_ms": 0.4915,
+      "step_throughput_m_per_s": 13.825
+    },
+    {
+      "n": 100000,
+      "layout": "SoA_NumPy_InPlace",
+      "memory_mb": 7.725,
+      "step_ms": 0.4201,
+      "ke_ms": 0.2045,
+      "height_scan_ms": 0.024,
+      "random_read_ms": 0.2395,
+      "step_throughput_m_per_s": 238.039
+    },
+    {
+      "n": 250000,
+      "layout": "AoS_Python_List",
+      "memory_mb": 92.559,
+      "step_ms": 80.5969,
+      "ke_ms": 52.2897,
+      "height_scan_ms": 29.0724,
+      "random_read_ms": 13.2722,
+      "step_throughput_m_per_s": 3.102
+    },
+    {
+      "n": 250000,
+      "layout": "AoS_NumPy_Structured",
+      "memory_mb": 15.259,
+      "step_ms": 42.6533,
+      "ke_ms": 11.9116,
+      "height_scan_ms": 2.3937,
+      "random_read_ms": 3.9025,
+      "step_throughput_m_per_s": 5.861
+    },
+    {
+      "n": 250000,
+      "layout": "SoA_NumPy_Naive",
+      "memory_mb": 13.59,
+      "step_ms": 15.656,
+      "ke_ms": 5.1309,
+      "height_scan_ms": 0.0538,
+      "random_read_ms": 1.704,
+      "step_throughput_m_per_s": 15.968
+    },
+    {
+      "n": 250000,
+      "layout": "SoA_NumPy_InPlace",
+      "memory_mb": 19.312,
+      "step_ms": 2.1177,
+      "ke_ms": 1.1178,
+      "height_scan_ms": 0.0766,
+      "random_read_ms": 1.6582,
+      "step_throughput_m_per_s": 118.053
+    },
+    {
+      "n": 500000,
+      "layout": "AoS_Python_List",
+      "memory_mb": 185.172,
+      "step_ms": 185.4399,
+      "ke_ms": 117.7325,
+      "height_scan_ms": 55.335,
+      "random_read_ms": 11.979,
+      "step_throughput_m_per_s": 2.696
+    },
+    {
+      "n": 500000,
+      "layout": "AoS_NumPy_Structured",
+      "memory_mb": 30.518,
+      "step_ms": 79.5699,
+      "ke_ms": 23.1732,
+      "height_scan_ms": 4.8394,
+      "random_read_ms": 3.5887,
+      "step_throughput_m_per_s": 6.284
+    },
+    {
+      "n": 500000,
+      "layout": "SoA_NumPy_Naive",
+      "memory_mb": 27.18,
+      "step_ms": 29.7631,
+      "ke_ms": 9.9232,
+      "height_scan_ms": 0.3807,
+      "random_read_ms": 1.9809,
+      "step_throughput_m_per_s": 16.799
+    },
+    {
+      "n": 500000,
+      "layout": "SoA_NumPy_InPlace",
+      "memory_mb": 38.624,
+      "step_ms": 5.5513,
+      "ke_ms": 2.153,
+      "height_scan_ms": 0.2229,
+      "random_read_ms": 1.4977,
+      "step_throughput_m_per_s": 90.069
+    },
+    {
+      "n": 1000000,
+      "layout": "AoS_Python_List",
+      "memory_mb": 370.454,
+      "step_ms": 315.8246,
+      "ke_ms": 208.9485,
+      "height_scan_ms": 112.0479,
+      "random_read_ms": 13.46,
+      "step_throughput_m_per_s": 3.166
+    },
+    {
+      "n": 1000000,
+      "layout": "AoS_NumPy_Structured",
+      "memory_mb": 61.035,
+      "step_ms": 164.1607,
+      "ke_ms": 47.5398,
+      "height_scan_ms": 9.3747,
+      "random_read_ms": 3.9619,
+      "step_throughput_m_per_s": 6.092
+    },
+    {
+      "n": 1000000,
+      "layout": "SoA_NumPy_Naive",
+      "memory_mb": 54.359,
+      "step_ms": 77.239,
+      "ke_ms": 23.3263,
+      "height_scan_ms": 1.2663,
+      "random_read_ms": 2.5481,
+      "step_throughput_m_per_s": 12.947
+    },
+    {
+      "n": 1000000,
+      "layout": "SoA_NumPy_InPlace",
+      "memory_mb": 77.248,
+      "step_ms": 18.1036,
+      "ke_ms": 8.138,
+      "height_scan_ms": 1.3021,
+      "random_read_ms": 2.7213,
+      "step_throughput_m_per_s": 55.238
+    }
+  ]
+}
